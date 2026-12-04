@@ -9,7 +9,7 @@ A dedicated cybersecurity student.</p>
 | --- | --- |
 | **[Vulnerability Vault](https://github.com/5775567/vulnerability-vault)** — تطبيق سطح مكتب لتسجيل الثغرات والبحث فيها وتصنيفها حسب الخطورة. | Desktop application for recording, searching, and categorizing vulnerability records. **Python · PyQt5 · MySQL** |
 | **[SuperMarket](https://github.com/5775567/supermarket-python)** — نظام سطح مكتب للمبيعات والمخزون والمشتريات والعملاء والفواتير. | Retail desktop application for sales, inventory, purchases, customers, and invoicing. **Python · CustomTkinter · MySQL** |
-| **[نظام سوبرماركت لعميل](https://github.com/5775567/retail-pos-case-study)** — مشروع تطبيق سطح مكتب لنقاط البيع وإدارة المخزون. | Public case study of a client supermarket system for point of sale and inventory management. **C# · WPF** |
+| **نظام سوبرماركت لعميل** — مشروع تطبيق سطح مكتب لنقاط البيع وإدارة المخزون. | Client supermarket system for point of sale and inventory management. **C# · WPF** |
 | **[سينما بلس](https://github.com/5775567/cinema-plus)** — واجهة ويب متعددة الصفحات للأفلام والمسلسلات. | Cinema Plus, a multi-page website frontend for movies and series. **HTML · CSS · JavaScript** |
 
 <details>
