@@ -5,25 +5,18 @@ A dedicated cybersecurity student.</p>
 
 ## أعمال مختارة · Selected work
 
-### نظام إدارة سوبرماركت · Retail Management System
-
-مشروع لعميل في قطاع التجزئة.  
-A supermarket management system built for a retail client.
+| المشروع | Project |
+| --- | --- |
+| **[Vulnerability Vault](https://github.com/5775567/vulnerability-vault)** — تطبيق سطح مكتب لتسجيل الثغرات والبحث فيها وتصنيفها حسب الخطورة. | Desktop application for recording, searching, and categorizing vulnerability records. **Python · PyQt5 · MySQL** |
+| **SuperMarket** — نظام سطح مكتب للمبيعات والمخزون والمشتريات والعملاء والفواتير. | Retail desktop application for sales, inventory, purchases, customers, and invoicing. **Python · CustomTkinter · MySQL** |
+| **نظام سوبرماركت لعميل** — مشروع تطبيق سطح مكتب لنقاط البيع وإدارة المخزون. | Client supermarket system for point of sale and inventory management. **C# · WPF** |
+| **سينما بلس** — واجهة ويب متعددة الصفحات للأفلام والمسلسلات. | Cinema Plus, a multi-page website frontend for movies and series. **HTML · CSS · JavaScript** |
 
 <details>
-<summary>وظائف النظام · System scope</summary>
+<summary>الدراسة التقنية · Technical studies</summary>
 
-إدارة المبيعات والمخزون ضمن نظام واحد.  
-Combines sales and inventory management in one system.
+- **تطبيقات سطح المكتب ببايثون · Python desktop development:** OOP, file handling, Tkinter, PyQt, SQL integration, ORM concepts, threading, and Windows packaging.
+- **الدراسة الجامعية · University coursework:** Cybersecurity fundamentals, data structures and algorithms, databases, web design and development, operating systems, computer architecture, and cryptography.
+- **الشبكات · Networking:** Data communication, computer networks, and ongoing CCNA study.
 
 </details>
-
-### مشروع العطور · Fragrance Project
-
-مشروع برمجي في قطاع العطور.  
-A software project for the fragrance sector.
-
-### تطبيق تدريبي لأمن الويب · Web Security Training Application
-
-تطبيق لدراسة ثغرات الويب ضمن بيئة تدريبية.  
-An application for studying web vulnerabilities in a training environment.
