@@ -1,13 +1,20 @@
-<h1>Hi, I’m 12FY 👋</h1>
+<p align="center">
+  <img src="./profile-banner.svg" alt="Younes (12FY) · Cybersecurity Student" width="100%">
+</p>
 
-> Cybersecurity student with an interest in web security, networking, and programming.
+<div dir="rtl">
 
-I’m learning how web applications and networks work, how they handle data, and how to write software with security in mind.
+## أنا يونس
 
-### What I study
+طالب أمن سيبراني في السنة الثالثة بالجامعة. أدرس بجد واجتهاد، وأوسّع معرفتي خارج المقررات بدراسة الشبكات ومواضيع **CCNA** والعمل على مشاريع عملية.
 
-| Area | Focus |
-| --- | --- |
-| **Web security** | How browsers, servers, and applications handle requests and data |
-| **Networking** | How devices communicate and how traffic moves between them |
-| **Programming** | Building software and understanding how its components fit together |
+أتعلم الإنجليزية المستخدمة في تخصص الأمن السيبراني، ومستواي في الإنجليزية العامة **A2**.
+
+## مشاريعي
+
+- **نظام سوبرماركت** — مشروع لعميل لإدارة السوبرماركت.
+- **مشروع العطور** — أحد المشاريع اللي اشتغلت عليها.
+- **تطبيق تدريبي لأمن الويب** — مشروع أتعلم فيه عن ثغرات تطبيقات الويب.
+
+</div>
+
