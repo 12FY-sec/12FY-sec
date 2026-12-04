@@ -1,14 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
-<title id="title">Younes · 12FY</title><desc id="desc">Cybersecurity student · Networking and programming</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1020"/><stop offset="1" stop-color="#151637"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a5b4fc" stroke-opacity=".12"/></pattern><linearGradient id="line"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-<rect x="1" y="1" width="1198" height="388" rx="26" fill="url(#bg)" stroke="#42466c"/>
-<rect x="680" y="24" width="494" height="342" rx="22" fill="url(#grid)"/>
-<g transform="translate(950 194)" fill="none" stroke="url(#line)">
-<circle r="126" stroke-opacity=".35"/><circle r="93" stroke-opacity=".5"/><circle r="58" stroke-opacity=".7"/>
-<path d="M-126 0H126M0-126V126M-89-89L89 89M89-89L-89 89" stroke-opacity=".32"/>
-<path d="M0-58L50-29V29L0 58-50 29V-29Z" stroke-width="2"/><path d="M-19-14L-33 0-19 14M19-14L33 0 19 14M7-19L-7 19" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="#5eead4" stroke="none"><circle cy="-126" r="5"/><circle cx="93" r="5"/><circle cx="-89" cy="89" r="5"/><circle cx="89" cy="-89" r="5"/></g></g>
-<g font-family="system-ui, sans-serif"><text x="64" y="90" fill="#5eead4" font-size="23" font-weight="700" letter-spacing="5">12FY</text><text x="60" y="210" fill="#f8fafc" font-size="106" font-weight="800" letter-spacing="-5">YOUNES</text><text x="65" y="265" fill="#dce4ff" font-size="28" font-weight="600">Software Development &amp; Cybersecurity</text><text x="66" y="319" fill="#a5b4d9" font-size="23">Python  /  C++  /  C#  /  Java  /  Web</text></g>
-<path d="M66 346H238" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="400" viewBox="0 0 1100 400" role="img" aria-labelledby="title">
+  <title id="title">Younes 12FY — Software and Cybersecurity</title>
+  <defs>
+    <pattern id="paper-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#182721" stroke-opacity=".15"/></pattern>
+    <clipPath id="panel"><rect width="1100" height="400" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1100" height="400" fill="#f1f0e7"/>
+    <path d="M750 0H1100V400H710Z" fill="#d6fa78"/>
+    <path d="M750 0H1100V400H710Z" fill="url(#paper-grid)"/>
+    <path d="M54 79H1046M54 326H1046" stroke="#1c2c26" stroke-opacity=".4"/>
+    <g fill="#162721" font-family="system-ui, sans-serif">
+      <text x="54" y="54" font-weight="750" font-size="19" letter-spacing="3">12FY / PORTFOLIO</text>
+      <text x="50" y="220" font-weight="850" font-size="132" letter-spacing="-9">Younes</text>
+      <text x="57" y="277" font-weight="580" font-size="33">Software &amp; Cybersecurity</text>
+      <text x="55" y="369" font-weight="650" font-size="22">Python  ·  C++  ·  C#  ·  Java</text>
+      <text x="1046" y="369" text-anchor="end" font-weight="650" font-size="22">Web  /  Networks</text>
+    </g>
+    <g fill="none" stroke="#162721" stroke-width="2">
+      <path d="M820 278V182l82-49 82 49v96l-82 36zM820 182l82 44 82-44M902 226v88M902 133v47"/>
+      <path d="M861 160l82 47v89M943 160l-82 47v89M820 229l82 43 82-43" stroke-opacity=".45"/>
+      <circle cx="902" cy="226" r="48" stroke-dasharray="3 6"/>
+    </g>
+    <g fill="#162721"><circle cx="820" cy="182" r="5"/><circle cx="902" cy="133" r="5"/><circle cx="984" cy="182" r="5"/><circle cx="902" cy="226" r="7"/><circle cx="902" cy="314" r="5"/></g>
+  </g>
+  <rect x=".5" y=".5" width="1099" height="399" rx="22" fill="none" stroke="#4a5b50"/>
 </svg>
-
