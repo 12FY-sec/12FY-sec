@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="400" viewBox="0 0 1100 400" role="img" aria-labelledby="title">
-  <title id="title">Younes 12FY — Software and Cybersecurity</title>
+  <title id="title">Younes · 12FY</title>
   <defs>
     <pattern id="paper-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#182721" stroke-opacity=".15"/></pattern>
     <clipPath id="panel"><rect width="1100" height="400" rx="22"/></clipPath>
@@ -12,9 +12,6 @@
     <g fill="#162721" font-family="system-ui, sans-serif">
       <text x="54" y="54" font-weight="750" font-size="19" letter-spacing="3">12FY / PORTFOLIO</text>
       <text x="50" y="220" font-weight="850" font-size="132" letter-spacing="-9">Younes</text>
-      <text x="57" y="277" font-weight="580" font-size="33">Software &amp; Cybersecurity</text>
-      <text x="55" y="369" font-weight="650" font-size="22">Python  ·  C++  ·  C#  ·  Java</text>
-      <text x="1046" y="369" text-anchor="end" font-weight="650" font-size="22">Web  /  Networks</text>
     </g>
     <g fill="none" stroke="#162721" stroke-width="2">
       <path d="M820 278V182l82-49 82 49v96l-82 36zM820 182l82 44 82-44M902 226v88M902 133v47"/>
@@ -25,3 +22,4 @@
   </g>
   <rect x=".5" y=".5" width="1099" height="399" rx="22" fill="none" stroke="#4a5b50"/>
 </svg>
+

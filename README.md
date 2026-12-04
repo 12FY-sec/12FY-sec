@@ -1,4 +1,7 @@
-<p align="center"><img src="./profile-banner.svg" alt="Younes · 12FY — Software and Cybersecurity" width="100%"></p>
+<p align="center"><img src="./profile-banner.svg" alt="Younes · 12FY" width="100%"></p>
+
+<p align="center"><strong>طالب أمن سيبراني مجتهد في مجاله.</strong><br>
+A dedicated cybersecurity student.</p>
 
 ## أعمال مختارة · Selected work
 
@@ -24,16 +27,3 @@ A software project for the fragrance sector.
 
 تطبيق لدراسة ثغرات الويب ضمن بيئة تدريبية.  
 An application for studying web vulnerabilities in a training environment.
-
----
-
-## عني · About
-
-<div dir="rtl">
-يونس، طالب أمن سيبراني في السنة الثالثة. أعمل على تطبيقات الويب وأنظمة الأعمال، ودرست الشبكات ضمن مسار CCNA.
-</div>
-
-I’m Younes, a third-year cybersecurity student working on web applications and business software. My networking studies include CCNA.
-
-**اللغات التي درستها · Languages studied**  
-Python · C++ · C# · Java · Web development technologies
