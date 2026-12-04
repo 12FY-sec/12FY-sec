@@ -8,6 +8,7 @@
 <path d="M-126 0H126M0-126V126M-89-89L89 89M89-89L-89 89" stroke-opacity=".32"/>
 <path d="M0-58L50-29V29L0 58-50 29V-29Z" stroke-width="2"/><path d="M-19-14L-33 0-19 14M19-14L33 0 19 14M7-19L-7 19" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <g fill="#5eead4" stroke="none"><circle cy="-126" r="5"/><circle cx="93" r="5"/><circle cx="-89" cy="89" r="5"/><circle cx="89" cy="-89" r="5"/></g></g>
-<g font-family="system-ui, sans-serif"><text x="64" y="90" fill="#5eead4" font-size="23" font-weight="700" letter-spacing="5">12FY</text><text x="60" y="210" fill="#f8fafc" font-size="106" font-weight="800" letter-spacing="-5">YOUNES</text><text x="65" y="265" fill="#dce4ff" font-size="32" font-weight="600">Cybersecurity Student</text><text x="66" y="319" fill="#a5b4d9" font-size="23">Web Security  /  Networking  /  Programming</text></g>
+<g font-family="system-ui, sans-serif"><text x="64" y="90" fill="#5eead4" font-size="23" font-weight="700" letter-spacing="5">12FY</text><text x="60" y="210" fill="#f8fafc" font-size="106" font-weight="800" letter-spacing="-5">YOUNES</text><text x="65" y="265" fill="#dce4ff" font-size="28" font-weight="600">Software Development &amp; Cybersecurity</text><text x="66" y="319" fill="#a5b4d9" font-size="23">Python  /  C++  /  C#  /  Java  /  Web</text></g>
 <path d="M66 346H238" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
 </svg>
+
